@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "storeroom-mobile",
+    "name": "storeroom",
     "slug": "storeroom-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "storeroommobile",
+    "icon": "./assets/images/logo.png",
+    "scheme": "storeroom",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -38,7 +38,9 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-barcode-scanner",
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true,
